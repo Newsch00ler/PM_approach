@@ -1,0 +1,5 @@
+Business Process Intelligence 2012: https://ais.win.tue.nl/bpi/2012/challenge.html
+Business Process Intelligence 2015: https://ais.win.tue.nl/bpi/2015/challenge.html
+Business Process Intelligence 2017: https://ais.win.tue.nl/bpi/2017/challenge.html
+Business Process Intelligence 2018: https://ais.win.tue.nl/bpi/2018/challenge.html
+Business Process Intelligence 2019: https://icpmconference.org/2019/icpm-2019/contests-challenges/bpi-challenge-2019
